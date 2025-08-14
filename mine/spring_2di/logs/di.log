@@ -1,0 +1,638 @@
+2025-08-13T13:52:23.933+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : Starting Spring2diApplication using Java 17.0.5 with PID 16840 (C:\Class250615\spring_workspace\spring_2di\target\classes started by C103 in C:\Class250615\spring_workspace\spring_2di)
+2025-08-13T13:52:23.937+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : No active profile set, falling back to 1 default profile: "default"
+2025-08-13T13:52:23.994+09:00  INFO 16840 --- [spring_2di] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-08-13T13:52:24.606+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-08-13T13:52:24.635+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : Started Spring2diApplication in 1.241 seconds (process running for 1.966)
+2025-08-13T13:52:24.642+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.context.annotation.internalConfigurationAnnotationProcessor 
+2025-08-13T13:52:24.648+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.context.annotation.internalAutowiredAnnotationProcessor 
+2025-08-13T13:52:24.649+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.context.annotation.internalCommonAnnotationProcessor 
+2025-08-13T13:52:24.650+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.context.event.internalEventListenerProcessor 
+2025-08-13T13:52:24.651+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.context.event.internalEventListenerFactory 
+2025-08-13T13:52:24.653+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : spring2diApplication 
+2025-08-13T13:52:24.653+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.internalCachingMetadataReaderFactory 
+2025-08-13T13:52:24.654+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.AutoConfigurationPackages 
+2025-08-13T13:52:24.655+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.context.PropertyPlaceholderAutoConfiguration 
+2025-08-13T13:52:24.656+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : propertySourcesPlaceholderConfigurer 
+2025-08-13T13:52:24.667+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.jmx.JmxAutoConfiguration 
+2025-08-13T13:52:24.668+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : mbeanExporter 
+2025-08-13T13:52:24.669+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : objectNamingStrategy 
+2025-08-13T13:52:24.669+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : mbeanServer 
+2025-08-13T13:52:24.670+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.context.properties.ConfigurationPropertiesBindingPostProcessor 
+2025-08-13T13:52:24.671+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.context.internalConfigurationPropertiesBinder 
+2025-08-13T13:52:24.672+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.context.properties.BoundConfigurationProperties 
+2025-08-13T13:52:24.677+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.context.properties.EnableConfigurationPropertiesRegistrar.methodValidationExcludeFilter 
+2025-08-13T13:52:24.681+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : spring.jmx-org.springframework.boot.autoconfigure.jmx.JmxProperties 
+2025-08-13T13:52:24.683+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.admin.SpringApplicationAdminJmxAutoConfiguration 
+2025-08-13T13:52:24.684+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : springApplicationAdminRegistrar 
+2025-08-13T13:52:24.684+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.aop.AopAutoConfiguration$ClassProxyingConfiguration 
+2025-08-13T13:52:24.685+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : forceAutoProxyCreatorToUseClassProxying 
+2025-08-13T13:52:24.685+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.aop.AopAutoConfiguration 
+2025-08-13T13:52:24.686+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.availability.ApplicationAvailabilityAutoConfiguration 
+2025-08-13T13:52:24.686+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : applicationAvailability 
+2025-08-13T13:52:24.687+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.context.ConfigurationPropertiesAutoConfiguration 
+2025-08-13T13:52:24.689+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.context.LifecycleAutoConfiguration 
+2025-08-13T13:52:24.698+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : lifecycleProcessor 
+2025-08-13T13:52:24.699+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : spring.lifecycle-org.springframework.boot.autoconfigure.context.LifecycleProperties 
+2025-08-13T13:52:24.702+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.info.ProjectInfoAutoConfiguration 
+2025-08-13T13:52:24.705+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : spring.info-org.springframework.boot.autoconfigure.info.ProjectInfoProperties 
+2025-08-13T13:52:24.733+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.sql.init.SqlInitializationAutoConfiguration 
+2025-08-13T13:52:24.734+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : spring.sql.init-org.springframework.boot.autoconfigure.sql.init.SqlInitializationProperties 
+2025-08-13T13:52:24.736+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.sql.init.dependency.DatabaseInitializationDependencyConfigurer$DependsOnDatabaseInitializationPostProcessor 
+2025-08-13T13:52:24.737+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.ssl.SslAutoConfiguration 
+2025-08-13T13:52:24.738+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : fileWatcher 
+2025-08-13T13:52:24.741+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : sslPropertiesSslBundleRegistrar 
+2025-08-13T13:52:24.744+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : sslBundleRegistry 
+2025-08-13T13:52:24.745+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : spring.ssl-org.springframework.boot.autoconfigure.ssl.SslProperties 
+2025-08-13T13:52:24.749+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskExecutorConfigurations$ThreadPoolTaskExecutorBuilderConfiguration 
+2025-08-13T13:52:24.749+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : threadPoolTaskExecutorBuilder 
+2025-08-13T13:52:24.750+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskExecutorConfigurations$SimpleAsyncTaskExecutorBuilderConfiguration 
+2025-08-13T13:52:24.751+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : simpleAsyncTaskExecutorBuilder 
+2025-08-13T13:52:24.752+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskExecutorConfigurations$AsyncConfigurerConfiguration 
+2025-08-13T13:52:24.753+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : applicationTaskExecutorAsyncConfigurer 
+2025-08-13T13:52:24.754+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskExecutorConfigurations$TaskExecutorConfiguration 
+2025-08-13T13:52:24.756+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : applicationTaskExecutor 
+2025-08-13T13:52:24.766+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskExecutorConfigurations$BootstrapExecutorConfiguration 
+2025-08-13T13:52:24.768+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : bootstrapExecutorAliasPostProcessor 
+2025-08-13T13:52:24.768+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskExecutionAutoConfiguration 
+2025-08-13T13:52:24.769+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : spring.task.execution-org.springframework.boot.autoconfigure.task.TaskExecutionProperties 
+2025-08-13T13:52:24.770+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskSchedulingConfigurations$ThreadPoolTaskSchedulerBuilderConfiguration 
+2025-08-13T13:52:24.770+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : threadPoolTaskSchedulerBuilder 
+2025-08-13T13:52:24.771+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskSchedulingConfigurations$SimpleAsyncTaskSchedulerBuilderConfiguration 
+2025-08-13T13:52:24.772+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : simpleAsyncTaskSchedulerBuilder 
+2025-08-13T13:52:24.772+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskSchedulingAutoConfiguration 
+2025-08-13T13:52:24.773+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : spring.task.scheduling-org.springframework.boot.autoconfigure.task.TaskSchedulingProperties 
+2025-08-13T13:52:24.774+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.devtools.autoconfigure.LocalDevToolsAutoConfiguration$RestartConfiguration 
+2025-08-13T13:52:24.775+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : restartingClassPathChangedEventListener 
+2025-08-13T13:52:24.778+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : classPathFileSystemWatcher 
+2025-08-13T13:52:24.779+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : classPathRestartStrategy 
+2025-08-13T13:52:24.780+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : fileSystemWatcherFactory 
+2025-08-13T13:52:24.781+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : conditionEvaluationDeltaLoggingListener 
+2025-08-13T13:52:24.783+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.devtools.autoconfigure.LocalDevToolsAutoConfiguration$LiveReloadConfiguration 
+2025-08-13T13:52:24.783+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : liveReloadServer 
+2025-08-13T13:52:24.783+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : optionalLiveReloadServer 
+2025-08-13T13:52:24.784+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : liveReloadServerEventListener 
+2025-08-13T13:52:24.784+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.devtools.autoconfigure.LocalDevToolsAutoConfiguration 
+2025-08-13T13:52:24.785+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : spring.devtools-org.springframework.boot.devtools.autoconfigure.DevToolsProperties 
+2025-08-13T13:52:24.786+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.aop.config.internalAutoProxyCreator 
+2025-08-13T13:52:24.788+09:00  INFO 16840 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 현재 bean 의 갯수 : 71
+2025-08-13T14:09:02.889+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : Starting Spring2diApplication using Java 17.0.5 with PID 13880 (C:\Class250615\spring_workspace\spring_2di\target\classes started by C103 in C:\Class250615\spring_workspace\spring_2di)
+2025-08-13T14:09:02.892+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : No active profile set, falling back to 1 default profile: "default"
+2025-08-13T14:09:02.971+09:00  INFO 13880 --- [spring_2di] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-08-13T14:09:03.956+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.s.component.CustomerController       : CustomerController setter - service : 
+2025-08-13T14:09:04.135+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-08-13T14:09:04.173+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : Started Spring2diApplication in 1.88 seconds (process running for 2.66)
+2025-08-13T14:09:04.182+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.context.annotation.internalConfigurationAnnotationProcessor 
+2025-08-13T14:09:04.185+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.context.annotation.internalAutowiredAnnotationProcessor 
+2025-08-13T14:09:04.186+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.context.annotation.internalCommonAnnotationProcessor 
+2025-08-13T14:09:04.187+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.context.event.internalEventListenerProcessor 
+2025-08-13T14:09:04.189+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.context.event.internalEventListenerFactory 
+2025-08-13T14:09:04.191+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : spring2diApplication 
+2025-08-13T14:09:04.192+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.internalCachingMetadataReaderFactory 
+2025-08-13T14:09:04.208+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : customerController 
+2025-08-13T14:09:04.209+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : customerDao 
+2025-08-13T14:09:04.210+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : customerService 
+2025-08-13T14:09:04.211+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.AutoConfigurationPackages 
+2025-08-13T14:09:04.213+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.context.PropertyPlaceholderAutoConfiguration 
+2025-08-13T14:09:04.215+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : propertySourcesPlaceholderConfigurer 
+2025-08-13T14:09:04.218+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.aop.AopAutoConfiguration$ClassProxyingConfiguration 
+2025-08-13T14:09:04.219+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : forceAutoProxyCreatorToUseClassProxying 
+2025-08-13T14:09:04.220+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.aop.AopAutoConfiguration 
+2025-08-13T14:09:04.221+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.availability.ApplicationAvailabilityAutoConfiguration 
+2025-08-13T14:09:04.222+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : applicationAvailability 
+2025-08-13T14:09:04.223+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.context.ConfigurationPropertiesAutoConfiguration 
+2025-08-13T14:09:04.224+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.context.properties.ConfigurationPropertiesBindingPostProcessor 
+2025-08-13T14:09:04.225+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.context.internalConfigurationPropertiesBinder 
+2025-08-13T14:09:04.226+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.context.properties.BoundConfigurationProperties 
+2025-08-13T14:09:04.226+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.context.properties.EnableConfigurationPropertiesRegistrar.methodValidationExcludeFilter 
+2025-08-13T14:09:04.227+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.context.LifecycleAutoConfiguration 
+2025-08-13T14:09:04.227+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : lifecycleProcessor 
+2025-08-13T14:09:04.228+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : spring.lifecycle-org.springframework.boot.autoconfigure.context.LifecycleProperties 
+2025-08-13T14:09:04.229+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.info.ProjectInfoAutoConfiguration 
+2025-08-13T14:09:04.231+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : spring.info-org.springframework.boot.autoconfigure.info.ProjectInfoProperties 
+2025-08-13T14:09:04.232+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.sql.init.SqlInitializationAutoConfiguration 
+2025-08-13T14:09:04.235+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : spring.sql.init-org.springframework.boot.autoconfigure.sql.init.SqlInitializationProperties 
+2025-08-13T14:09:04.236+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.sql.init.dependency.DatabaseInitializationDependencyConfigurer$DependsOnDatabaseInitializationPostProcessor 
+2025-08-13T14:09:04.237+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.ssl.SslAutoConfiguration 
+2025-08-13T14:09:04.238+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : fileWatcher 
+2025-08-13T14:09:04.238+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : sslPropertiesSslBundleRegistrar 
+2025-08-13T14:09:04.239+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : sslBundleRegistry 
+2025-08-13T14:09:04.240+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : spring.ssl-org.springframework.boot.autoconfigure.ssl.SslProperties 
+2025-08-13T14:09:04.241+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskExecutorConfigurations$ThreadPoolTaskExecutorBuilderConfiguration 
+2025-08-13T14:09:04.242+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : threadPoolTaskExecutorBuilder 
+2025-08-13T14:09:04.243+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskExecutorConfigurations$SimpleAsyncTaskExecutorBuilderConfiguration 
+2025-08-13T14:09:04.244+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : simpleAsyncTaskExecutorBuilder 
+2025-08-13T14:09:04.245+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskExecutorConfigurations$AsyncConfigurerConfiguration 
+2025-08-13T14:09:04.247+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : applicationTaskExecutorAsyncConfigurer 
+2025-08-13T14:09:04.247+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskExecutorConfigurations$TaskExecutorConfiguration 
+2025-08-13T14:09:04.248+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : applicationTaskExecutor 
+2025-08-13T14:09:04.248+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskExecutorConfigurations$BootstrapExecutorConfiguration 
+2025-08-13T14:09:04.249+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : bootstrapExecutorAliasPostProcessor 
+2025-08-13T14:09:04.249+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskExecutionAutoConfiguration 
+2025-08-13T14:09:04.250+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : spring.task.execution-org.springframework.boot.autoconfigure.task.TaskExecutionProperties 
+2025-08-13T14:09:04.251+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskSchedulingConfigurations$ThreadPoolTaskSchedulerBuilderConfiguration 
+2025-08-13T14:09:04.251+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : threadPoolTaskSchedulerBuilder 
+2025-08-13T14:09:04.252+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskSchedulingConfigurations$SimpleAsyncTaskSchedulerBuilderConfiguration 
+2025-08-13T14:09:04.252+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : simpleAsyncTaskSchedulerBuilder 
+2025-08-13T14:09:04.255+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskSchedulingAutoConfiguration 
+2025-08-13T14:09:04.257+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : spring.task.scheduling-org.springframework.boot.autoconfigure.task.TaskSchedulingProperties 
+2025-08-13T14:09:04.258+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.devtools.autoconfigure.LocalDevToolsAutoConfiguration$RestartConfiguration 
+2025-08-13T14:09:04.258+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : restartingClassPathChangedEventListener 
+2025-08-13T14:09:04.259+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : classPathFileSystemWatcher 
+2025-08-13T14:09:04.259+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : classPathRestartStrategy 
+2025-08-13T14:09:04.260+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : fileSystemWatcherFactory 
+2025-08-13T14:09:04.260+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : conditionEvaluationDeltaLoggingListener 
+2025-08-13T14:09:04.261+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.devtools.autoconfigure.LocalDevToolsAutoConfiguration$LiveReloadConfiguration 
+2025-08-13T14:09:04.261+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : liveReloadServer 
+2025-08-13T14:09:04.263+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : optionalLiveReloadServer 
+2025-08-13T14:09:04.264+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : liveReloadServerEventListener 
+2025-08-13T14:09:04.264+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.devtools.autoconfigure.LocalDevToolsAutoConfiguration 
+2025-08-13T14:09:04.265+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : spring.devtools-org.springframework.boot.devtools.autoconfigure.DevToolsProperties 
+2025-08-13T14:09:04.265+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.aop.config.internalAutoProxyCreator 
+2025-08-13T14:09:04.266+09:00  INFO 13880 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 현재 bean 의 갯수 : 67
+2025-08-13T14:09:19.539+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : Starting Spring2diApplication using Java 17.0.5 with PID 25628 (C:\Class250615\spring_workspace\spring_2di\target\classes started by C103 in C:\Class250615\spring_workspace\spring_2di)
+2025-08-13T14:09:19.543+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : No active profile set, falling back to 1 default profile: "default"
+2025-08-13T14:09:19.604+09:00  INFO 25628 --- [spring_2di] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-08-13T14:09:20.140+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.s.component.CustomerController       : CustomerController setter - service : 
+2025-08-13T14:09:20.259+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-08-13T14:09:20.292+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : Started Spring2diApplication in 1.301 seconds (process running for 1.731)
+2025-08-13T14:09:20.300+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.context.annotation.internalConfigurationAnnotationProcessor 
+2025-08-13T14:09:20.304+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.context.annotation.internalAutowiredAnnotationProcessor 
+2025-08-13T14:09:20.305+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.context.annotation.internalCommonAnnotationProcessor 
+2025-08-13T14:09:20.306+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.context.event.internalEventListenerProcessor 
+2025-08-13T14:09:20.306+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.context.event.internalEventListenerFactory 
+2025-08-13T14:09:20.307+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : spring2diApplication 
+2025-08-13T14:09:20.308+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.internalCachingMetadataReaderFactory 
+2025-08-13T14:09:20.309+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : customerController 
+2025-08-13T14:09:20.310+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : customerDao 
+2025-08-13T14:09:20.312+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : customerService 
+2025-08-13T14:09:20.312+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.AutoConfigurationPackages 
+2025-08-13T14:09:20.314+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.context.PropertyPlaceholderAutoConfiguration 
+2025-08-13T14:09:20.320+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : propertySourcesPlaceholderConfigurer 
+2025-08-13T14:09:20.321+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.aop.AopAutoConfiguration$ClassProxyingConfiguration 
+2025-08-13T14:09:20.322+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : forceAutoProxyCreatorToUseClassProxying 
+2025-08-13T14:09:20.324+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.aop.AopAutoConfiguration 
+2025-08-13T14:09:20.328+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.availability.ApplicationAvailabilityAutoConfiguration 
+2025-08-13T14:09:20.334+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : applicationAvailability 
+2025-08-13T14:09:20.335+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.context.ConfigurationPropertiesAutoConfiguration 
+2025-08-13T14:09:20.339+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.context.properties.ConfigurationPropertiesBindingPostProcessor 
+2025-08-13T14:09:20.340+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.context.internalConfigurationPropertiesBinder 
+2025-08-13T14:09:20.341+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.context.properties.BoundConfigurationProperties 
+2025-08-13T14:09:20.341+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.context.properties.EnableConfigurationPropertiesRegistrar.methodValidationExcludeFilter 
+2025-08-13T14:09:20.342+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.context.LifecycleAutoConfiguration 
+2025-08-13T14:09:20.342+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : lifecycleProcessor 
+2025-08-13T14:09:20.343+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : spring.lifecycle-org.springframework.boot.autoconfigure.context.LifecycleProperties 
+2025-08-13T14:09:20.343+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.info.ProjectInfoAutoConfiguration 
+2025-08-13T14:09:20.344+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : spring.info-org.springframework.boot.autoconfigure.info.ProjectInfoProperties 
+2025-08-13T14:09:20.344+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.sql.init.SqlInitializationAutoConfiguration 
+2025-08-13T14:09:20.346+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : spring.sql.init-org.springframework.boot.autoconfigure.sql.init.SqlInitializationProperties 
+2025-08-13T14:09:20.348+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.sql.init.dependency.DatabaseInitializationDependencyConfigurer$DependsOnDatabaseInitializationPostProcessor 
+2025-08-13T14:09:20.349+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.ssl.SslAutoConfiguration 
+2025-08-13T14:09:20.350+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : fileWatcher 
+2025-08-13T14:09:20.351+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : sslPropertiesSslBundleRegistrar 
+2025-08-13T14:09:20.351+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : sslBundleRegistry 
+2025-08-13T14:09:20.352+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : spring.ssl-org.springframework.boot.autoconfigure.ssl.SslProperties 
+2025-08-13T14:09:20.352+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskExecutorConfigurations$ThreadPoolTaskExecutorBuilderConfiguration 
+2025-08-13T14:09:20.353+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : threadPoolTaskExecutorBuilder 
+2025-08-13T14:09:20.354+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskExecutorConfigurations$SimpleAsyncTaskExecutorBuilderConfiguration 
+2025-08-13T14:09:20.355+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : simpleAsyncTaskExecutorBuilder 
+2025-08-13T14:09:20.355+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskExecutorConfigurations$AsyncConfigurerConfiguration 
+2025-08-13T14:09:20.356+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : applicationTaskExecutorAsyncConfigurer 
+2025-08-13T14:09:20.356+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskExecutorConfigurations$TaskExecutorConfiguration 
+2025-08-13T14:09:20.357+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : applicationTaskExecutor 
+2025-08-13T14:09:20.358+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskExecutorConfigurations$BootstrapExecutorConfiguration 
+2025-08-13T14:09:20.358+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : bootstrapExecutorAliasPostProcessor 
+2025-08-13T14:09:20.359+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskExecutionAutoConfiguration 
+2025-08-13T14:09:20.359+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : spring.task.execution-org.springframework.boot.autoconfigure.task.TaskExecutionProperties 
+2025-08-13T14:09:20.360+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskSchedulingConfigurations$ThreadPoolTaskSchedulerBuilderConfiguration 
+2025-08-13T14:09:20.361+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : threadPoolTaskSchedulerBuilder 
+2025-08-13T14:09:20.361+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskSchedulingConfigurations$SimpleAsyncTaskSchedulerBuilderConfiguration 
+2025-08-13T14:09:20.362+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : simpleAsyncTaskSchedulerBuilder 
+2025-08-13T14:09:20.363+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskSchedulingAutoConfiguration 
+2025-08-13T14:09:20.364+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : spring.task.scheduling-org.springframework.boot.autoconfigure.task.TaskSchedulingProperties 
+2025-08-13T14:09:20.365+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.devtools.autoconfigure.LocalDevToolsAutoConfiguration$RestartConfiguration 
+2025-08-13T14:09:20.365+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : restartingClassPathChangedEventListener 
+2025-08-13T14:09:20.366+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : classPathFileSystemWatcher 
+2025-08-13T14:09:20.367+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : classPathRestartStrategy 
+2025-08-13T14:09:20.369+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : fileSystemWatcherFactory 
+2025-08-13T14:09:20.369+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : conditionEvaluationDeltaLoggingListener 
+2025-08-13T14:09:20.370+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.devtools.autoconfigure.LocalDevToolsAutoConfiguration$LiveReloadConfiguration 
+2025-08-13T14:09:20.370+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : liveReloadServer 
+2025-08-13T14:09:20.371+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : optionalLiveReloadServer 
+2025-08-13T14:09:20.372+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : liveReloadServerEventListener 
+2025-08-13T14:09:20.373+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.devtools.autoconfigure.LocalDevToolsAutoConfiguration 
+2025-08-13T14:09:20.374+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : spring.devtools-org.springframework.boot.devtools.autoconfigure.DevToolsProperties 
+2025-08-13T14:09:20.374+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.aop.config.internalAutoProxyCreator 
+2025-08-13T14:09:20.375+09:00  INFO 25628 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 현재 bean 의 갯수 : 67
+2025-08-13T14:16:25.389+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : Starting Spring2diApplication using Java 17.0.5 with PID 16780 (C:\Class250615\spring_workspace\spring_2di\target\classes started by C103 in C:\Class250615\spring_workspace\spring_2di)
+2025-08-13T14:16:25.392+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : No active profile set, falling back to 1 default profile: "default"
+2025-08-13T14:16:25.466+09:00  INFO 16780 --- [spring_2di] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-08-13T14:16:25.949+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.s.component.CustomerController       : CustomerController setter - service : 
+2025-08-13T14:16:26.041+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-08-13T14:16:26.061+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : Started Spring2diApplication in 1.24 seconds (process running for 1.673)
+2025-08-13T14:16:26.069+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.context.annotation.internalConfigurationAnnotationProcessor 
+2025-08-13T14:16:26.070+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.context.annotation.internalAutowiredAnnotationProcessor 
+2025-08-13T14:16:26.072+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.context.annotation.internalCommonAnnotationProcessor 
+2025-08-13T14:16:26.072+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.context.event.internalEventListenerProcessor 
+2025-08-13T14:16:26.073+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.context.event.internalEventListenerFactory 
+2025-08-13T14:16:26.074+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : spring2diApplication 
+2025-08-13T14:16:26.075+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.internalCachingMetadataReaderFactory 
+2025-08-13T14:16:26.075+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : customerController 
+2025-08-13T14:16:26.079+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : customerDao 
+2025-08-13T14:16:26.080+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : customerService 
+2025-08-13T14:16:26.083+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.AutoConfigurationPackages 
+2025-08-13T14:16:26.084+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.context.PropertyPlaceholderAutoConfiguration 
+2025-08-13T14:16:26.085+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : propertySourcesPlaceholderConfigurer 
+2025-08-13T14:16:26.086+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.aop.AopAutoConfiguration$ClassProxyingConfiguration 
+2025-08-13T14:16:26.086+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : forceAutoProxyCreatorToUseClassProxying 
+2025-08-13T14:16:26.087+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.aop.AopAutoConfiguration 
+2025-08-13T14:16:26.087+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.availability.ApplicationAvailabilityAutoConfiguration 
+2025-08-13T14:16:26.088+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : applicationAvailability 
+2025-08-13T14:16:26.088+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.context.ConfigurationPropertiesAutoConfiguration 
+2025-08-13T14:16:26.089+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.context.properties.ConfigurationPropertiesBindingPostProcessor 
+2025-08-13T14:16:26.089+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.context.internalConfigurationPropertiesBinder 
+2025-08-13T14:16:26.090+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.context.properties.BoundConfigurationProperties 
+2025-08-13T14:16:26.091+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.context.properties.EnableConfigurationPropertiesRegistrar.methodValidationExcludeFilter 
+2025-08-13T14:16:26.091+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.context.LifecycleAutoConfiguration 
+2025-08-13T14:16:26.091+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : lifecycleProcessor 
+2025-08-13T14:16:26.092+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : spring.lifecycle-org.springframework.boot.autoconfigure.context.LifecycleProperties 
+2025-08-13T14:16:26.093+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.info.ProjectInfoAutoConfiguration 
+2025-08-13T14:16:26.094+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : spring.info-org.springframework.boot.autoconfigure.info.ProjectInfoProperties 
+2025-08-13T14:16:26.095+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.sql.init.SqlInitializationAutoConfiguration 
+2025-08-13T14:16:26.095+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : spring.sql.init-org.springframework.boot.autoconfigure.sql.init.SqlInitializationProperties 
+2025-08-13T14:16:26.096+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.sql.init.dependency.DatabaseInitializationDependencyConfigurer$DependsOnDatabaseInitializationPostProcessor 
+2025-08-13T14:16:26.096+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.ssl.SslAutoConfiguration 
+2025-08-13T14:16:26.097+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : fileWatcher 
+2025-08-13T14:16:26.098+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : sslPropertiesSslBundleRegistrar 
+2025-08-13T14:16:26.099+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : sslBundleRegistry 
+2025-08-13T14:16:26.100+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : spring.ssl-org.springframework.boot.autoconfigure.ssl.SslProperties 
+2025-08-13T14:16:26.100+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskExecutorConfigurations$ThreadPoolTaskExecutorBuilderConfiguration 
+2025-08-13T14:16:26.101+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : threadPoolTaskExecutorBuilder 
+2025-08-13T14:16:26.102+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskExecutorConfigurations$SimpleAsyncTaskExecutorBuilderConfiguration 
+2025-08-13T14:16:26.102+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : simpleAsyncTaskExecutorBuilder 
+2025-08-13T14:16:26.103+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskExecutorConfigurations$AsyncConfigurerConfiguration 
+2025-08-13T14:16:26.103+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : applicationTaskExecutorAsyncConfigurer 
+2025-08-13T14:16:26.103+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskExecutorConfigurations$TaskExecutorConfiguration 
+2025-08-13T14:16:26.104+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : applicationTaskExecutor 
+2025-08-13T14:16:26.104+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskExecutorConfigurations$BootstrapExecutorConfiguration 
+2025-08-13T14:16:26.105+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : bootstrapExecutorAliasPostProcessor 
+2025-08-13T14:16:26.105+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskExecutionAutoConfiguration 
+2025-08-13T14:16:26.107+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : spring.task.execution-org.springframework.boot.autoconfigure.task.TaskExecutionProperties 
+2025-08-13T14:16:26.107+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskSchedulingConfigurations$ThreadPoolTaskSchedulerBuilderConfiguration 
+2025-08-13T14:16:26.108+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : threadPoolTaskSchedulerBuilder 
+2025-08-13T14:16:26.108+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskSchedulingConfigurations$SimpleAsyncTaskSchedulerBuilderConfiguration 
+2025-08-13T14:16:26.109+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : simpleAsyncTaskSchedulerBuilder 
+2025-08-13T14:16:26.110+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskSchedulingAutoConfiguration 
+2025-08-13T14:16:26.111+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : spring.task.scheduling-org.springframework.boot.autoconfigure.task.TaskSchedulingProperties 
+2025-08-13T14:16:26.111+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.devtools.autoconfigure.LocalDevToolsAutoConfiguration$RestartConfiguration 
+2025-08-13T14:16:26.112+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : restartingClassPathChangedEventListener 
+2025-08-13T14:16:26.112+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : classPathFileSystemWatcher 
+2025-08-13T14:16:26.113+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : classPathRestartStrategy 
+2025-08-13T14:16:26.114+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : fileSystemWatcherFactory 
+2025-08-13T14:16:26.114+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : conditionEvaluationDeltaLoggingListener 
+2025-08-13T14:16:26.115+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.devtools.autoconfigure.LocalDevToolsAutoConfiguration$LiveReloadConfiguration 
+2025-08-13T14:16:26.116+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : liveReloadServer 
+2025-08-13T14:16:26.117+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : optionalLiveReloadServer 
+2025-08-13T14:16:26.117+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : liveReloadServerEventListener 
+2025-08-13T14:16:26.117+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.devtools.autoconfigure.LocalDevToolsAutoConfiguration 
+2025-08-13T14:16:26.117+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : spring.devtools-org.springframework.boot.devtools.autoconfigure.DevToolsProperties 
+2025-08-13T14:16:26.118+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.aop.config.internalAutoProxyCreator 
+2025-08-13T14:16:26.118+09:00  INFO 16780 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 현재 bean 의 갯수 : 67
+2025-08-13T14:42:44.772+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : Starting Spring2diApplication using Java 17.0.5 with PID 22012 (C:\Class250615\spring_workspace\spring_2di\target\classes started by C103 in C:\Class250615\spring_workspace\spring_2di)
+2025-08-13T14:42:44.777+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : No active profile set, falling back to 1 default profile: "default"
+2025-08-13T14:42:44.842+09:00  INFO 22012 --- [spring_2di] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-08-13T14:42:45.486+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-08-13T14:42:45.509+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : Started Spring2diApplication in 1.34 seconds (process running for 1.803)
+2025-08-13T14:42:45.516+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.context.annotation.internalConfigurationAnnotationProcessor 
+2025-08-13T14:42:45.519+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.context.annotation.internalAutowiredAnnotationProcessor 
+2025-08-13T14:42:45.520+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.context.annotation.internalCommonAnnotationProcessor 
+2025-08-13T14:42:45.521+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.context.event.internalEventListenerProcessor 
+2025-08-13T14:42:45.523+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.context.event.internalEventListenerFactory 
+2025-08-13T14:42:45.523+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : spring2diApplication 
+2025-08-13T14:42:45.524+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.internalCachingMetadataReaderFactory 
+2025-08-13T14:42:45.531+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : customerController 
+2025-08-13T14:42:45.532+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : customerDao 
+2025-08-13T14:42:45.532+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : customerService 
+2025-08-13T14:42:45.533+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.AutoConfigurationPackages 
+2025-08-13T14:42:45.533+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.context.PropertyPlaceholderAutoConfiguration 
+2025-08-13T14:42:45.534+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : propertySourcesPlaceholderConfigurer 
+2025-08-13T14:42:45.534+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.aop.AopAutoConfiguration$ClassProxyingConfiguration 
+2025-08-13T14:42:45.535+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : forceAutoProxyCreatorToUseClassProxying 
+2025-08-13T14:42:45.535+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.aop.AopAutoConfiguration 
+2025-08-13T14:42:45.536+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.availability.ApplicationAvailabilityAutoConfiguration 
+2025-08-13T14:42:45.537+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : applicationAvailability 
+2025-08-13T14:42:45.537+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.context.ConfigurationPropertiesAutoConfiguration 
+2025-08-13T14:42:45.539+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.context.properties.ConfigurationPropertiesBindingPostProcessor 
+2025-08-13T14:42:45.540+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.context.internalConfigurationPropertiesBinder 
+2025-08-13T14:42:45.540+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.context.properties.BoundConfigurationProperties 
+2025-08-13T14:42:45.541+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.context.properties.EnableConfigurationPropertiesRegistrar.methodValidationExcludeFilter 
+2025-08-13T14:42:45.542+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.context.LifecycleAutoConfiguration 
+2025-08-13T14:42:45.544+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : lifecycleProcessor 
+2025-08-13T14:42:45.545+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : spring.lifecycle-org.springframework.boot.autoconfigure.context.LifecycleProperties 
+2025-08-13T14:42:45.546+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.info.ProjectInfoAutoConfiguration 
+2025-08-13T14:42:45.547+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : spring.info-org.springframework.boot.autoconfigure.info.ProjectInfoProperties 
+2025-08-13T14:42:45.547+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.sql.init.SqlInitializationAutoConfiguration 
+2025-08-13T14:42:45.550+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : spring.sql.init-org.springframework.boot.autoconfigure.sql.init.SqlInitializationProperties 
+2025-08-13T14:42:45.551+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.sql.init.dependency.DatabaseInitializationDependencyConfigurer$DependsOnDatabaseInitializationPostProcessor 
+2025-08-13T14:42:45.552+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.ssl.SslAutoConfiguration 
+2025-08-13T14:42:45.552+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : fileWatcher 
+2025-08-13T14:42:45.553+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : sslPropertiesSslBundleRegistrar 
+2025-08-13T14:42:45.553+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : sslBundleRegistry 
+2025-08-13T14:42:45.553+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : spring.ssl-org.springframework.boot.autoconfigure.ssl.SslProperties 
+2025-08-13T14:42:45.554+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskExecutorConfigurations$ThreadPoolTaskExecutorBuilderConfiguration 
+2025-08-13T14:42:45.555+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : threadPoolTaskExecutorBuilder 
+2025-08-13T14:42:45.556+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskExecutorConfigurations$SimpleAsyncTaskExecutorBuilderConfiguration 
+2025-08-13T14:42:45.556+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : simpleAsyncTaskExecutorBuilder 
+2025-08-13T14:42:45.556+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskExecutorConfigurations$AsyncConfigurerConfiguration 
+2025-08-13T14:42:45.557+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : applicationTaskExecutorAsyncConfigurer 
+2025-08-13T14:42:45.557+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskExecutorConfigurations$TaskExecutorConfiguration 
+2025-08-13T14:42:45.559+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : applicationTaskExecutor 
+2025-08-13T14:42:45.560+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskExecutorConfigurations$BootstrapExecutorConfiguration 
+2025-08-13T14:42:45.562+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : bootstrapExecutorAliasPostProcessor 
+2025-08-13T14:42:45.563+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskExecutionAutoConfiguration 
+2025-08-13T14:42:45.564+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : spring.task.execution-org.springframework.boot.autoconfigure.task.TaskExecutionProperties 
+2025-08-13T14:42:45.565+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskSchedulingConfigurations$ThreadPoolTaskSchedulerBuilderConfiguration 
+2025-08-13T14:42:45.569+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : threadPoolTaskSchedulerBuilder 
+2025-08-13T14:42:45.570+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskSchedulingConfigurations$SimpleAsyncTaskSchedulerBuilderConfiguration 
+2025-08-13T14:42:45.571+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : simpleAsyncTaskSchedulerBuilder 
+2025-08-13T14:42:45.572+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskSchedulingAutoConfiguration 
+2025-08-13T14:42:45.572+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : spring.task.scheduling-org.springframework.boot.autoconfigure.task.TaskSchedulingProperties 
+2025-08-13T14:42:45.573+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.devtools.autoconfigure.LocalDevToolsAutoConfiguration$RestartConfiguration 
+2025-08-13T14:42:45.573+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : restartingClassPathChangedEventListener 
+2025-08-13T14:42:45.574+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : classPathFileSystemWatcher 
+2025-08-13T14:42:45.576+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : classPathRestartStrategy 
+2025-08-13T14:42:45.577+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : fileSystemWatcherFactory 
+2025-08-13T14:42:45.578+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : conditionEvaluationDeltaLoggingListener 
+2025-08-13T14:42:45.578+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.devtools.autoconfigure.LocalDevToolsAutoConfiguration$LiveReloadConfiguration 
+2025-08-13T14:42:45.579+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : liveReloadServer 
+2025-08-13T14:42:45.579+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : optionalLiveReloadServer 
+2025-08-13T14:42:45.580+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : liveReloadServerEventListener 
+2025-08-13T14:42:45.580+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.devtools.autoconfigure.LocalDevToolsAutoConfiguration 
+2025-08-13T14:42:45.581+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : spring.devtools-org.springframework.boot.devtools.autoconfigure.DevToolsProperties 
+2025-08-13T14:42:45.582+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.aop.config.internalAutoProxyCreator 
+2025-08-13T14:42:45.583+09:00  INFO 22012 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 현재 bean 의 갯수 : 67
+2025-08-13T14:43:09.285+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : Starting Spring2diApplication using Java 17.0.5 with PID 15596 (C:\Class250615\spring_workspace\spring_2di\target\classes started by C103 in C:\Class250615\spring_workspace\spring_2di)
+2025-08-13T14:43:09.288+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : No active profile set, falling back to 1 default profile: "default"
+2025-08-13T14:43:09.363+09:00  INFO 15596 --- [spring_2di] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-08-13T14:43:10.085+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-08-13T14:43:10.110+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : Started Spring2diApplication in 1.423 seconds (process running for 2.069)
+2025-08-13T14:43:10.120+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.context.annotation.internalConfigurationAnnotationProcessor
+2025-08-13T14:43:10.123+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.context.annotation.internalAutowiredAnnotationProcessor
+2025-08-13T14:43:10.124+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.context.annotation.internalCommonAnnotationProcessor
+2025-08-13T14:43:10.125+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.context.event.internalEventListenerProcessor
+2025-08-13T14:43:10.126+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.context.event.internalEventListenerFactory
+2025-08-13T14:43:10.126+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : spring2diApplication
+2025-08-13T14:43:10.130+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.internalCachingMetadataReaderFactory
+2025-08-13T14:43:10.132+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : customerController
+2025-08-13T14:43:10.133+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : customerDao
+2025-08-13T14:43:10.134+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : customerService
+2025-08-13T14:43:10.135+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.AutoConfigurationPackages
+2025-08-13T14:43:10.135+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.context.PropertyPlaceholderAutoConfiguration
+2025-08-13T14:43:10.136+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : propertySourcesPlaceholderConfigurer
+2025-08-13T14:43:10.137+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.aop.AopAutoConfiguration$ClassProxyingConfiguration
+2025-08-13T14:43:10.139+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : forceAutoProxyCreatorToUseClassProxying
+2025-08-13T14:43:10.139+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.aop.AopAutoConfiguration
+2025-08-13T14:43:10.140+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.availability.ApplicationAvailabilityAutoConfiguration
+2025-08-13T14:43:10.140+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : applicationAvailability
+2025-08-13T14:43:10.141+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.context.ConfigurationPropertiesAutoConfiguration
+2025-08-13T14:43:10.142+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.context.properties.ConfigurationPropertiesBindingPostProcessor
+2025-08-13T14:43:10.143+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.context.internalConfigurationPropertiesBinder
+2025-08-13T14:43:10.144+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.context.properties.BoundConfigurationProperties
+2025-08-13T14:43:10.145+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.context.properties.EnableConfigurationPropertiesRegistrar.methodValidationExcludeFilter
+2025-08-13T14:43:10.146+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.context.LifecycleAutoConfiguration
+2025-08-13T14:43:10.148+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : lifecycleProcessor
+2025-08-13T14:43:10.149+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : spring.lifecycle-org.springframework.boot.autoconfigure.context.LifecycleProperties
+2025-08-13T14:43:10.149+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.info.ProjectInfoAutoConfiguration
+2025-08-13T14:43:10.152+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : spring.info-org.springframework.boot.autoconfigure.info.ProjectInfoProperties
+2025-08-13T14:43:10.152+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.sql.init.SqlInitializationAutoConfiguration
+2025-08-13T14:43:10.153+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : spring.sql.init-org.springframework.boot.autoconfigure.sql.init.SqlInitializationProperties
+2025-08-13T14:43:10.153+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.sql.init.dependency.DatabaseInitializationDependencyConfigurer$DependsOnDatabaseInitializationPostProcessor
+2025-08-13T14:43:10.154+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.ssl.SslAutoConfiguration
+2025-08-13T14:43:10.154+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : fileWatcher
+2025-08-13T14:43:10.155+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : sslPropertiesSslBundleRegistrar
+2025-08-13T14:43:10.155+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : sslBundleRegistry
+2025-08-13T14:43:10.155+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : spring.ssl-org.springframework.boot.autoconfigure.ssl.SslProperties
+2025-08-13T14:43:10.156+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskExecutorConfigurations$ThreadPoolTaskExecutorBuilderConfiguration
+2025-08-13T14:43:10.157+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : threadPoolTaskExecutorBuilder
+2025-08-13T14:43:10.158+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskExecutorConfigurations$SimpleAsyncTaskExecutorBuilderConfiguration
+2025-08-13T14:43:10.159+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : simpleAsyncTaskExecutorBuilder
+2025-08-13T14:43:10.159+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskExecutorConfigurations$AsyncConfigurerConfiguration
+2025-08-13T14:43:10.160+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : applicationTaskExecutorAsyncConfigurer
+2025-08-13T14:43:10.160+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskExecutorConfigurations$TaskExecutorConfiguration
+2025-08-13T14:43:10.162+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : applicationTaskExecutor
+2025-08-13T14:43:10.163+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskExecutorConfigurations$BootstrapExecutorConfiguration
+2025-08-13T14:43:10.164+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : bootstrapExecutorAliasPostProcessor
+2025-08-13T14:43:10.165+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskExecutionAutoConfiguration
+2025-08-13T14:43:10.167+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : spring.task.execution-org.springframework.boot.autoconfigure.task.TaskExecutionProperties
+2025-08-13T14:43:10.168+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskSchedulingConfigurations$ThreadPoolTaskSchedulerBuilderConfiguration
+2025-08-13T14:43:10.169+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : threadPoolTaskSchedulerBuilder
+2025-08-13T14:43:10.169+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskSchedulingConfigurations$SimpleAsyncTaskSchedulerBuilderConfiguration
+2025-08-13T14:43:10.169+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : simpleAsyncTaskSchedulerBuilder
+2025-08-13T14:43:10.170+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskSchedulingAutoConfiguration
+2025-08-13T14:43:10.170+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : spring.task.scheduling-org.springframework.boot.autoconfigure.task.TaskSchedulingProperties
+2025-08-13T14:43:10.171+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.devtools.autoconfigure.LocalDevToolsAutoConfiguration$RestartConfiguration
+2025-08-13T14:43:10.171+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : restartingClassPathChangedEventListener
+2025-08-13T14:43:10.177+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : classPathFileSystemWatcher
+2025-08-13T14:43:10.182+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : classPathRestartStrategy
+2025-08-13T14:43:10.184+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : fileSystemWatcherFactory
+2025-08-13T14:43:10.185+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : conditionEvaluationDeltaLoggingListener
+2025-08-13T14:43:10.186+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.devtools.autoconfigure.LocalDevToolsAutoConfiguration$LiveReloadConfiguration
+2025-08-13T14:43:10.188+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : liveReloadServer
+2025-08-13T14:43:10.191+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : optionalLiveReloadServer
+2025-08-13T14:43:10.192+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : liveReloadServerEventListener
+2025-08-13T14:43:10.192+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.devtools.autoconfigure.LocalDevToolsAutoConfiguration
+2025-08-13T14:43:10.193+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : spring.devtools-org.springframework.boot.devtools.autoconfigure.DevToolsProperties
+2025-08-13T14:43:10.193+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.aop.config.internalAutoProxyCreator
+2025-08-13T14:43:10.194+09:00  INFO 15596 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 현재 bean 의 갯수 : 67
+2025-08-13T14:46:11.932+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : Starting Spring2diApplication using Java 17.0.5 with PID 26136 (C:\Class250615\spring_workspace\spring_2di\target\classes started by C103 in C:\Class250615\spring_workspace\spring_2di)
+2025-08-13T14:46:11.935+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : No active profile set, falling back to 1 default profile: "default"
+2025-08-13T14:46:11.988+09:00  INFO 26136 --- [spring_2di] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-08-13T14:46:12.618+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-08-13T14:46:12.638+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : Started Spring2diApplication in 1.343 seconds (process running for 1.791)
+2025-08-13T14:46:12.646+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.context.annotation.internalConfigurationAnnotationProcessor
+2025-08-13T14:46:12.649+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.context.annotation.internalAutowiredAnnotationProcessor
+2025-08-13T14:46:12.651+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.context.annotation.internalCommonAnnotationProcessor
+2025-08-13T14:46:12.651+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.context.event.internalEventListenerProcessor
+2025-08-13T14:46:12.652+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.context.event.internalEventListenerFactory
+2025-08-13T14:46:12.652+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : spring2diApplication
+2025-08-13T14:46:12.653+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.internalCachingMetadataReaderFactory
+2025-08-13T14:46:12.653+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : customerController
+2025-08-13T14:46:12.654+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : customerDao
+2025-08-13T14:46:12.654+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : customerService
+2025-08-13T14:46:12.655+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.AutoConfigurationPackages
+2025-08-13T14:46:12.655+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.context.PropertyPlaceholderAutoConfiguration
+2025-08-13T14:46:12.655+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : propertySourcesPlaceholderConfigurer
+2025-08-13T14:46:12.656+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.aop.AopAutoConfiguration$ClassProxyingConfiguration
+2025-08-13T14:46:12.656+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : forceAutoProxyCreatorToUseClassProxying
+2025-08-13T14:46:12.657+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.aop.AopAutoConfiguration
+2025-08-13T14:46:12.657+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.availability.ApplicationAvailabilityAutoConfiguration
+2025-08-13T14:46:12.658+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : applicationAvailability
+2025-08-13T14:46:12.658+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.context.ConfigurationPropertiesAutoConfiguration
+2025-08-13T14:46:12.659+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.context.properties.ConfigurationPropertiesBindingPostProcessor
+2025-08-13T14:46:12.661+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.context.internalConfigurationPropertiesBinder
+2025-08-13T14:46:12.663+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.context.properties.BoundConfigurationProperties
+2025-08-13T14:46:12.665+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.context.properties.EnableConfigurationPropertiesRegistrar.methodValidationExcludeFilter
+2025-08-13T14:46:12.666+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.context.LifecycleAutoConfiguration
+2025-08-13T14:46:12.666+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : lifecycleProcessor
+2025-08-13T14:46:12.666+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : spring.lifecycle-org.springframework.boot.autoconfigure.context.LifecycleProperties
+2025-08-13T14:46:12.667+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.info.ProjectInfoAutoConfiguration
+2025-08-13T14:46:12.667+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : spring.info-org.springframework.boot.autoconfigure.info.ProjectInfoProperties
+2025-08-13T14:46:12.668+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.sql.init.SqlInitializationAutoConfiguration
+2025-08-13T14:46:12.668+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : spring.sql.init-org.springframework.boot.autoconfigure.sql.init.SqlInitializationProperties
+2025-08-13T14:46:12.669+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.sql.init.dependency.DatabaseInitializationDependencyConfigurer$DependsOnDatabaseInitializationPostProcessor
+2025-08-13T14:46:12.669+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.ssl.SslAutoConfiguration
+2025-08-13T14:46:12.670+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : fileWatcher
+2025-08-13T14:46:12.670+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : sslPropertiesSslBundleRegistrar
+2025-08-13T14:46:12.670+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : sslBundleRegistry
+2025-08-13T14:46:12.671+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : spring.ssl-org.springframework.boot.autoconfigure.ssl.SslProperties
+2025-08-13T14:46:12.671+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskExecutorConfigurations$ThreadPoolTaskExecutorBuilderConfiguration
+2025-08-13T14:46:12.672+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : threadPoolTaskExecutorBuilder
+2025-08-13T14:46:12.672+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskExecutorConfigurations$SimpleAsyncTaskExecutorBuilderConfiguration
+2025-08-13T14:46:12.672+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : simpleAsyncTaskExecutorBuilder
+2025-08-13T14:46:12.673+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskExecutorConfigurations$AsyncConfigurerConfiguration
+2025-08-13T14:46:12.673+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : applicationTaskExecutorAsyncConfigurer
+2025-08-13T14:46:12.673+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskExecutorConfigurations$TaskExecutorConfiguration
+2025-08-13T14:46:12.674+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : applicationTaskExecutor
+2025-08-13T14:46:12.674+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskExecutorConfigurations$BootstrapExecutorConfiguration
+2025-08-13T14:46:12.675+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : bootstrapExecutorAliasPostProcessor
+2025-08-13T14:46:12.675+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskExecutionAutoConfiguration
+2025-08-13T14:46:12.677+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : spring.task.execution-org.springframework.boot.autoconfigure.task.TaskExecutionProperties
+2025-08-13T14:46:12.678+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskSchedulingConfigurations$ThreadPoolTaskSchedulerBuilderConfiguration
+2025-08-13T14:46:12.679+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : threadPoolTaskSchedulerBuilder
+2025-08-13T14:46:12.680+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskSchedulingConfigurations$SimpleAsyncTaskSchedulerBuilderConfiguration
+2025-08-13T14:46:12.680+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : simpleAsyncTaskSchedulerBuilder
+2025-08-13T14:46:12.681+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskSchedulingAutoConfiguration
+2025-08-13T14:46:12.683+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : spring.task.scheduling-org.springframework.boot.autoconfigure.task.TaskSchedulingProperties
+2025-08-13T14:46:12.683+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.devtools.autoconfigure.LocalDevToolsAutoConfiguration$RestartConfiguration
+2025-08-13T14:46:12.684+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : restartingClassPathChangedEventListener
+2025-08-13T14:46:12.684+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : classPathFileSystemWatcher
+2025-08-13T14:46:12.684+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : classPathRestartStrategy
+2025-08-13T14:46:12.685+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : fileSystemWatcherFactory
+2025-08-13T14:46:12.686+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : conditionEvaluationDeltaLoggingListener
+2025-08-13T14:46:12.686+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.devtools.autoconfigure.LocalDevToolsAutoConfiguration$LiveReloadConfiguration
+2025-08-13T14:46:12.687+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : liveReloadServer
+2025-08-13T14:46:12.687+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : optionalLiveReloadServer
+2025-08-13T14:46:12.687+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : liveReloadServerEventListener
+2025-08-13T14:46:12.688+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.devtools.autoconfigure.LocalDevToolsAutoConfiguration
+2025-08-13T14:46:12.688+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : spring.devtools-org.springframework.boot.devtools.autoconfigure.DevToolsProperties
+2025-08-13T14:46:12.688+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.aop.config.internalAutoProxyCreator
+2025-08-13T14:46:12.689+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 현재 bean 의 갯수 : 67
+2025-08-13T14:46:12.689+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : -------------------
+2025-08-13T14:46:12.689+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.component.CustomerDao     : CustomerDao setter - groups : [user, admin, manager] 
+2025-08-13T14:46:12.690+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.s.component.CustomerService          : CustomerService test - dao : class org.iclass.spring_2di.component.CustomerDao
+2025-08-13T14:46:12.690+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.spring_2di.component.CustomerDao     : CustomerDao setter - groups : [user, admin, manager] 
+2025-08-13T14:46:12.691+09:00  INFO 26136 --- [spring_2di] [restartedMain] o.i.s.component.CustomerController       : CustomerController test - service : 
+2025-08-13T14:48:31.987+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : Starting Spring2diApplication using Java 17.0.5 with PID 24240 (C:\Class250615\spring_workspace\spring_2di\target\classes started by C103 in C:\Class250615\spring_workspace\spring_2di)
+2025-08-13T14:48:31.991+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : No active profile set, falling back to 1 default profile: "default"
+2025-08-13T14:48:32.061+09:00  INFO 24240 --- [spring_2di] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-08-13T14:48:32.787+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-08-13T14:48:32.822+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : Started Spring2diApplication in 1.596 seconds (process running for 2.202)
+2025-08-13T14:48:32.832+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.context.annotation.internalConfigurationAnnotationProcessor
+2025-08-13T14:48:32.835+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.context.annotation.internalAutowiredAnnotationProcessor
+2025-08-13T14:48:32.836+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.context.annotation.internalCommonAnnotationProcessor
+2025-08-13T14:48:32.837+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.context.event.internalEventListenerProcessor
+2025-08-13T14:48:32.839+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.context.event.internalEventListenerFactory
+2025-08-13T14:48:32.840+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : spring2diApplication
+2025-08-13T14:48:32.841+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.internalCachingMetadataReaderFactory
+2025-08-13T14:48:32.844+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : customerController
+2025-08-13T14:48:32.845+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : customerDao
+2025-08-13T14:48:32.846+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : customerService
+2025-08-13T14:48:32.846+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.AutoConfigurationPackages
+2025-08-13T14:48:32.847+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.context.PropertyPlaceholderAutoConfiguration
+2025-08-13T14:48:32.848+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : propertySourcesPlaceholderConfigurer
+2025-08-13T14:48:32.848+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.jmx.JmxAutoConfiguration
+2025-08-13T14:48:32.849+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : mbeanExporter
+2025-08-13T14:48:32.849+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : objectNamingStrategy
+2025-08-13T14:48:32.850+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : mbeanServer
+2025-08-13T14:48:32.850+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.context.properties.ConfigurationPropertiesBindingPostProcessor
+2025-08-13T14:48:32.850+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.context.internalConfigurationPropertiesBinder
+2025-08-13T14:48:32.851+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.context.properties.BoundConfigurationProperties
+2025-08-13T14:48:32.852+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.context.properties.EnableConfigurationPropertiesRegistrar.methodValidationExcludeFilter
+2025-08-13T14:48:32.853+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : spring.jmx-org.springframework.boot.autoconfigure.jmx.JmxProperties
+2025-08-13T14:48:32.854+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.admin.SpringApplicationAdminJmxAutoConfiguration
+2025-08-13T14:48:32.854+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : springApplicationAdminRegistrar
+2025-08-13T14:48:32.855+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.aop.AopAutoConfiguration$ClassProxyingConfiguration
+2025-08-13T14:48:32.855+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : forceAutoProxyCreatorToUseClassProxying
+2025-08-13T14:48:32.855+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.aop.AopAutoConfiguration
+2025-08-13T14:48:32.856+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.availability.ApplicationAvailabilityAutoConfiguration
+2025-08-13T14:48:32.856+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : applicationAvailability
+2025-08-13T14:48:32.859+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.context.ConfigurationPropertiesAutoConfiguration
+2025-08-13T14:48:32.859+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.context.LifecycleAutoConfiguration
+2025-08-13T14:48:32.860+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : lifecycleProcessor
+2025-08-13T14:48:32.862+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : spring.lifecycle-org.springframework.boot.autoconfigure.context.LifecycleProperties
+2025-08-13T14:48:32.863+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.info.ProjectInfoAutoConfiguration
+2025-08-13T14:48:32.865+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : spring.info-org.springframework.boot.autoconfigure.info.ProjectInfoProperties
+2025-08-13T14:48:32.865+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.sql.init.SqlInitializationAutoConfiguration
+2025-08-13T14:48:32.866+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : spring.sql.init-org.springframework.boot.autoconfigure.sql.init.SqlInitializationProperties
+2025-08-13T14:48:32.866+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.sql.init.dependency.DatabaseInitializationDependencyConfigurer$DependsOnDatabaseInitializationPostProcessor
+2025-08-13T14:48:32.867+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.ssl.SslAutoConfiguration
+2025-08-13T14:48:32.868+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : fileWatcher
+2025-08-13T14:48:32.868+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : sslPropertiesSslBundleRegistrar
+2025-08-13T14:48:32.868+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : sslBundleRegistry
+2025-08-13T14:48:32.869+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : spring.ssl-org.springframework.boot.autoconfigure.ssl.SslProperties
+2025-08-13T14:48:32.870+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskExecutorConfigurations$ThreadPoolTaskExecutorBuilderConfiguration
+2025-08-13T14:48:32.870+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : threadPoolTaskExecutorBuilder
+2025-08-13T14:48:32.870+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskExecutorConfigurations$SimpleAsyncTaskExecutorBuilderConfiguration
+2025-08-13T14:48:32.871+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : simpleAsyncTaskExecutorBuilder
+2025-08-13T14:48:32.871+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskExecutorConfigurations$AsyncConfigurerConfiguration
+2025-08-13T14:48:32.872+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : applicationTaskExecutorAsyncConfigurer
+2025-08-13T14:48:32.872+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskExecutorConfigurations$TaskExecutorConfiguration
+2025-08-13T14:48:32.873+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : applicationTaskExecutor
+2025-08-13T14:48:32.874+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskExecutorConfigurations$BootstrapExecutorConfiguration
+2025-08-13T14:48:32.877+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : bootstrapExecutorAliasPostProcessor
+2025-08-13T14:48:32.878+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskExecutionAutoConfiguration
+2025-08-13T14:48:32.878+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : spring.task.execution-org.springframework.boot.autoconfigure.task.TaskExecutionProperties
+2025-08-13T14:48:32.879+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskSchedulingConfigurations$ThreadPoolTaskSchedulerBuilderConfiguration
+2025-08-13T14:48:32.879+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : threadPoolTaskSchedulerBuilder
+2025-08-13T14:48:32.880+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskSchedulingConfigurations$SimpleAsyncTaskSchedulerBuilderConfiguration
+2025-08-13T14:48:32.880+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : simpleAsyncTaskSchedulerBuilder
+2025-08-13T14:48:32.881+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.autoconfigure.task.TaskSchedulingAutoConfiguration
+2025-08-13T14:48:32.881+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : spring.task.scheduling-org.springframework.boot.autoconfigure.task.TaskSchedulingProperties
+2025-08-13T14:48:32.882+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.devtools.autoconfigure.LocalDevToolsAutoConfiguration$RestartConfiguration
+2025-08-13T14:48:32.885+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : restartingClassPathChangedEventListener
+2025-08-13T14:48:32.885+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : classPathFileSystemWatcher
+2025-08-13T14:48:32.886+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : classPathRestartStrategy
+2025-08-13T14:48:32.886+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : fileSystemWatcherFactory
+2025-08-13T14:48:32.886+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : conditionEvaluationDeltaLoggingListener
+2025-08-13T14:48:32.887+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.devtools.autoconfigure.LocalDevToolsAutoConfiguration$LiveReloadConfiguration
+2025-08-13T14:48:32.887+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : liveReloadServer
+2025-08-13T14:48:32.888+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : optionalLiveReloadServer
+2025-08-13T14:48:32.888+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : liveReloadServerEventListener
+2025-08-13T14:48:32.888+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.boot.devtools.autoconfigure.LocalDevToolsAutoConfiguration
+2025-08-13T14:48:32.889+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : spring.devtools-org.springframework.boot.devtools.autoconfigure.DevToolsProperties
+2025-08-13T14:48:32.890+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 	 bean 이름 : org.springframework.aop.config.internalAutoProxyCreator
+2025-08-13T14:48:32.893+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : 현재 bean 의 갯수 : 74
+2025-08-13T14:48:32.897+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : -------------------
+2025-08-13T14:48:32.898+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.component.CustomerDao     : CustomerDao setter - groups : [user, admin, manager] 
+2025-08-13T14:48:32.899+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.s.component.CustomerService          : CustomerService test - dao : class org.iclass.spring_2di.component.CustomerDao
+2025-08-13T14:48:32.900+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.spring_2di.component.CustomerDao     : CustomerDao setter - groups : [user, admin, manager] 
+2025-08-13T14:48:32.900+09:00  INFO 24240 --- [spring_2di] [restartedMain] o.i.s.component.CustomerController       : CustomerController test - service : 
+2025-08-13T14:59:22.259+09:00  INFO 4680 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : Starting Spring2diApplication using Java 17.0.5 with PID 4680 (C:\Class250615\spring_workspace\spring_2di\target\classes started by C103 in C:\Class250615\spring_workspace\spring_2di)
+2025-08-13T14:59:22.262+09:00  INFO 4680 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : No active profile set, falling back to 1 default profile: "default"
+2025-08-13T14:59:22.318+09:00  INFO 4680 --- [spring_2di] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-08-13T14:59:23.108+09:00  INFO 4680 --- [spring_2di] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-08-13T14:59:23.140+09:00  INFO 4680 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : Started Spring2diApplication in 1.493 seconds (process running for 2.001)
+2025-08-13T14:59:23.158+09:00  INFO 4680 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : -------------------
+2025-08-13T14:59:23.158+09:00  INFO 4680 --- [spring_2di] [restartedMain] o.i.spring_2di.component.CustomerDao     : CustomerDao setter - groups : [user, admin, manager] 
+2025-08-13T14:59:23.160+09:00  INFO 4680 --- [spring_2di] [restartedMain] o.i.s.component.CustomerService          : CustomerService test - dao : class org.iclass.spring_2di.component.CustomerDao
+2025-08-13T14:59:23.161+09:00  INFO 4680 --- [spring_2di] [restartedMain] o.i.spring_2di.component.CustomerDao     : CustomerDao setter - groups : [user, admin, manager] 
+2025-08-13T14:59:23.161+09:00  INFO 4680 --- [spring_2di] [restartedMain] o.i.s.component.CustomerController       : CustomerController test - service : 
+2025-08-13T14:59:37.454+09:00  INFO 21376 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : Starting Spring2diApplication using Java 17.0.5 with PID 21376 (C:\Class250615\spring_workspace\spring_2di\target\classes started by C103 in C:\Class250615\spring_workspace\spring_2di)
+2025-08-13T14:59:37.457+09:00  INFO 21376 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : No active profile set, falling back to 1 default profile: "default"
+2025-08-13T14:59:37.527+09:00  INFO 21376 --- [spring_2di] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-08-13T14:59:38.332+09:00  INFO 21376 --- [spring_2di] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-08-13T14:59:38.362+09:00  INFO 21376 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : Started Spring2diApplication in 1.526 seconds (process running for 2.138)
+2025-08-13T14:59:38.370+09:00  INFO 21376 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : -------------------
+2025-08-13T14:59:38.372+09:00  INFO 21376 --- [spring_2di] [restartedMain] o.i.spring_2di.component.CustomerDao     : CustomerDao setter - groups : [user, admin, manager] 
+2025-08-13T14:59:38.374+09:00  INFO 21376 --- [spring_2di] [restartedMain] o.i.s.component.CustomerService          : CustomerService test - dao : class org.iclass.spring_2di.component.CustomerDao
+2025-08-13T14:59:38.375+09:00  INFO 21376 --- [spring_2di] [restartedMain] o.i.spring_2di.component.CustomerDao     : CustomerDao setter - groups : [user, admin, manager] 
+2025-08-13T14:59:38.377+09:00  INFO 21376 --- [spring_2di] [restartedMain] o.i.s.component.CustomerController       : CustomerController test - service : 
+2025-08-13T14:59:54.741+09:00  INFO 27768 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : Starting Spring2diApplication using Java 17.0.5 with PID 27768 (C:\Class250615\spring_workspace\spring_2di\target\classes started by C103 in C:\Class250615\spring_workspace\spring_2di)
+2025-08-13T14:59:54.746+09:00  INFO 27768 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : No active profile set, falling back to 1 default profile: "default"
+2025-08-13T14:59:54.813+09:00  INFO 27768 --- [spring_2di] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-08-13T14:59:55.535+09:00  INFO 27768 --- [spring_2di] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-08-13T14:59:55.568+09:00  INFO 27768 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : Started Spring2diApplication in 1.42 seconds (process running for 2.041)
+2025-08-13T14:59:55.573+09:00  INFO 27768 --- [spring_2di] [restartedMain] o.i.spring_2di.Spring2diApplication      : -------------------
+2025-08-13T14:59:55.574+09:00  INFO 27768 --- [spring_2di] [restartedMain] o.i.spring_2di.component.CustomerDao     : CustomerDao setter - groups : [user, admin, manager] 
+2025-08-13T14:59:55.577+09:00  INFO 27768 --- [spring_2di] [restartedMain] o.i.s.component.CustomerService          : CustomerService test - dao : class org.iclass.spring_2di.component.CustomerDao
+2025-08-13T14:59:55.578+09:00  INFO 27768 --- [spring_2di] [restartedMain] o.i.spring_2di.component.CustomerDao     : CustomerDao setter - groups : [user, admin, manager] 
+2025-08-13T14:59:55.580+09:00  INFO 27768 --- [spring_2di] [restartedMain] o.i.s.component.CustomerController       : CustomerController test - service : 

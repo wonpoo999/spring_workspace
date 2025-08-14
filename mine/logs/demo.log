@@ -1,0 +1,120 @@
+2025-08-13T12:20:05.815+09:00  INFO 8492 --- [spring_1demo] [restartedMain] o.i.spring_1demo.Spring1demoApplication  : Starting Spring1demoApplication using Java 17.0.5 with PID 8492 (C:\Class250615\spring_workspace\spring_1demo\target\classes started by C103 in C:\Class250615\spring_workspace)
+2025-08-13T12:20:05.819+09:00 DEBUG 8492 --- [spring_1demo] [restartedMain] o.i.spring_1demo.Spring1demoApplication  : Running with Spring Boot v3.5.4, Spring v6.2.9
+2025-08-13T12:20:05.820+09:00  INFO 8492 --- [spring_1demo] [restartedMain] o.i.spring_1demo.Spring1demoApplication  : No active profile set, falling back to 1 default profile: "default"
+2025-08-13T12:20:05.897+09:00  INFO 8492 --- [spring_1demo] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-08-13T12:20:06.626+09:00  INFO 8492 --- [spring_1demo] [restartedMain] o.i.s.spring.NewDemoController           : NewDemoController 持失切 - 
+2025-08-13T12:20:06.633+09:00  INFO 8492 --- [spring_1demo] [restartedMain] o.i.spring_1demo.spring.NewDemoService   : NewDemoService 持失切 - 
+2025-08-13T12:20:06.637+09:00  INFO 8492 --- [spring_1demo] [restartedMain] o.iclass.spring_1demo.spring.NewDemoDao  : NewDemoDao 持失切 - Hi,SpringBoot!!
+2025-08-13T12:20:06.819+09:00  INFO 8492 --- [spring_1demo] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-08-13T12:20:06.856+09:00  INFO 8492 --- [spring_1demo] [restartedMain] o.i.spring_1demo.Spring1demoApplication  : Started Spring1demoApplication in 1.688 seconds (process running for 2.362)
+2025-08-13T12:20:06.880+09:00  INFO 8492 --- [spring_1demo] [restartedMain] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-08-13T12:20:06.917+09:00 ERROR 8492 --- [spring_1demo] [restartedMain] o.s.boot.SpringApplication               : Application run failed
+
+java.lang.Error: Unresolved compilation problem: 
+	The method hello(String) is undefined for the type NewDemoController
+
+	at org.iclass.spring_1demo.spring.NewDemoRunner.run(NewDemoRunner.java:18) ~[classes/:na]
+	at org.springframework.boot.SpringApplication.lambda$callRunner$5(SpringApplication.java:788) ~[spring-boot-3.5.4.jar:3.5.4]
+	at org.springframework.util.function.ThrowingConsumer$1.acceptWithException(ThrowingConsumer.java:82) ~[spring-core-6.2.9.jar:6.2.9]
+	at org.springframework.util.function.ThrowingConsumer.accept(ThrowingConsumer.java:60) ~[spring-core-6.2.9.jar:6.2.9]
+	at org.springframework.util.function.ThrowingConsumer$1.accept(ThrowingConsumer.java:86) ~[spring-core-6.2.9.jar:6.2.9]
+	at org.springframework.boot.SpringApplication.callRunner(SpringApplication.java:796) ~[spring-boot-3.5.4.jar:3.5.4]
+	at org.springframework.boot.SpringApplication.callRunner(SpringApplication.java:787) ~[spring-boot-3.5.4.jar:3.5.4]
+	at org.springframework.boot.SpringApplication.lambda$callRunners$3(SpringApplication.java:772) ~[spring-boot-3.5.4.jar:3.5.4]
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:183) ~[na:na]
+	at java.base/java.util.stream.SortedOps$SizedRefSortingSink.end(SortedOps.java:357) ~[na:na]
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:510) ~[na:na]
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499) ~[na:na]
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:150) ~[na:na]
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:173) ~[na:na]
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234) ~[na:na]
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596) ~[na:na]
+	at org.springframework.boot.SpringApplication.callRunners(SpringApplication.java:772) ~[spring-boot-3.5.4.jar:3.5.4]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:325) ~[spring-boot-3.5.4.jar:3.5.4]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1361) ~[spring-boot-3.5.4.jar:3.5.4]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1350) ~[spring-boot-3.5.4.jar:3.5.4]
+	at org.iclass.spring_1demo.Spring1demoApplication.main(Spring1demoApplication.java:10) ~[classes/:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[na:na]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568) ~[na:na]
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:50) ~[spring-boot-devtools-3.5.4.jar:3.5.4]
+
+2025-08-13T12:20:31.887+09:00  INFO 4276 --- [spring_1demo] [restartedMain] o.i.spring_1demo.Spring1demoApplication  : Starting Spring1demoApplication using Java 17.0.5 with PID 4276 (C:\Class250615\spring_workspace\spring_1demo\target\classes started by C103 in C:\Class250615\spring_workspace)
+2025-08-13T12:20:31.890+09:00 DEBUG 4276 --- [spring_1demo] [restartedMain] o.i.spring_1demo.Spring1demoApplication  : Running with Spring Boot v3.5.4, Spring v6.2.9
+2025-08-13T12:20:31.892+09:00  INFO 4276 --- [spring_1demo] [restartedMain] o.i.spring_1demo.Spring1demoApplication  : No active profile set, falling back to 1 default profile: "default"
+2025-08-13T12:20:31.954+09:00  INFO 4276 --- [spring_1demo] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-08-13T12:20:32.621+09:00  INFO 4276 --- [spring_1demo] [restartedMain] o.i.s.spring.NewDemoController           : NewDemoController 持失切 - 
+2025-08-13T12:20:32.626+09:00  INFO 4276 --- [spring_1demo] [restartedMain] o.i.spring_1demo.spring.NewDemoService   : NewDemoService 持失切 - 
+2025-08-13T12:20:32.628+09:00  INFO 4276 --- [spring_1demo] [restartedMain] o.iclass.spring_1demo.spring.NewDemoDao  : NewDemoDao 持失切 - Hi,SpringBoot!!
+2025-08-13T12:20:32.731+09:00  INFO 4276 --- [spring_1demo] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-08-13T12:20:32.759+09:00  INFO 4276 --- [spring_1demo] [restartedMain] o.i.spring_1demo.Spring1demoApplication  : Started Spring1demoApplication in 1.45 seconds (process running for 2.098)
+2025-08-13T12:20:32.766+09:00  INFO 4276 --- [spring_1demo] [restartedMain] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-08-13T12:20:32.806+09:00 ERROR 4276 --- [spring_1demo] [restartedMain] o.s.boot.SpringApplication               : Application run failed
+
+java.lang.Error: Unresolved compilation problem: 
+	The method hello(String) is undefined for the type NewDemoController
+
+	at org.iclass.spring_1demo.spring.NewDemoRunner.run(NewDemoRunner.java:18) ~[classes/:na]
+	at org.springframework.boot.SpringApplication.lambda$callRunner$5(SpringApplication.java:788) ~[spring-boot-3.5.4.jar:3.5.4]
+	at org.springframework.util.function.ThrowingConsumer$1.acceptWithException(ThrowingConsumer.java:82) ~[spring-core-6.2.9.jar:6.2.9]
+	at org.springframework.util.function.ThrowingConsumer.accept(ThrowingConsumer.java:60) ~[spring-core-6.2.9.jar:6.2.9]
+	at org.springframework.util.function.ThrowingConsumer$1.accept(ThrowingConsumer.java:86) ~[spring-core-6.2.9.jar:6.2.9]
+	at org.springframework.boot.SpringApplication.callRunner(SpringApplication.java:796) ~[spring-boot-3.5.4.jar:3.5.4]
+	at org.springframework.boot.SpringApplication.callRunner(SpringApplication.java:787) ~[spring-boot-3.5.4.jar:3.5.4]
+	at org.springframework.boot.SpringApplication.lambda$callRunners$3(SpringApplication.java:772) ~[spring-boot-3.5.4.jar:3.5.4]
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:183) ~[na:na]
+	at java.base/java.util.stream.SortedOps$SizedRefSortingSink.end(SortedOps.java:357) ~[na:na]
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:510) ~[na:na]
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499) ~[na:na]
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:150) ~[na:na]
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:173) ~[na:na]
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234) ~[na:na]
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596) ~[na:na]
+	at org.springframework.boot.SpringApplication.callRunners(SpringApplication.java:772) ~[spring-boot-3.5.4.jar:3.5.4]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:325) ~[spring-boot-3.5.4.jar:3.5.4]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1361) ~[spring-boot-3.5.4.jar:3.5.4]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1350) ~[spring-boot-3.5.4.jar:3.5.4]
+	at org.iclass.spring_1demo.Spring1demoApplication.main(Spring1demoApplication.java:10) ~[classes/:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[na:na]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568) ~[na:na]
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:50) ~[spring-boot-devtools-3.5.4.jar:3.5.4]
+
+2025-08-13T13:36:26.408+09:00  INFO 30608 --- [spring_1demo] [restartedMain] o.i.spring_1demo.Spring1demoApplication  : Starting Spring1demoApplication using Java 17.0.5 with PID 30608 (C:\Class250615\spring_workspace\spring_1demo\target\classes started by C103 in C:\Class250615\spring_workspace)
+2025-08-13T13:36:26.423+09:00 DEBUG 30608 --- [spring_1demo] [restartedMain] o.i.spring_1demo.Spring1demoApplication  : Running with Spring Boot v3.5.4, Spring v6.2.9
+2025-08-13T13:36:26.437+09:00  INFO 30608 --- [spring_1demo] [restartedMain] o.i.spring_1demo.Spring1demoApplication  : No active profile set, falling back to 1 default profile: "default"
+2025-08-13T13:36:26.515+09:00  INFO 30608 --- [spring_1demo] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-08-13T13:36:27.276+09:00  INFO 30608 --- [spring_1demo] [restartedMain] o.i.s.spring.NewDemoController           : NewDemoController 持失切 - 
+2025-08-13T13:36:27.283+09:00  INFO 30608 --- [spring_1demo] [restartedMain] o.i.spring_1demo.spring.NewDemoService   : NewDemoService 持失切 - 
+2025-08-13T13:36:27.285+09:00  INFO 30608 --- [spring_1demo] [restartedMain] o.iclass.spring_1demo.spring.NewDemoDao  : NewDemoDao 持失切 - Hi,SpringBoot!!
+2025-08-13T13:36:27.412+09:00  INFO 30608 --- [spring_1demo] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-08-13T13:36:27.442+09:00  INFO 30608 --- [spring_1demo] [restartedMain] o.i.spring_1demo.Spring1demoApplication  : Started Spring1demoApplication in 1.688 seconds (process running for 2.261)
+2025-08-13T13:36:40.064+09:00  INFO 22964 --- [spring_1demo] [restartedMain] o.i.spring_1demo.Spring1demoApplication  : Starting Spring1demoApplication using Java 17.0.5 with PID 22964 (C:\Class250615\spring_workspace\spring_1demo\target\classes started by C103 in C:\Class250615\spring_workspace)
+2025-08-13T13:36:40.067+09:00 DEBUG 22964 --- [spring_1demo] [restartedMain] o.i.spring_1demo.Spring1demoApplication  : Running with Spring Boot v3.5.4, Spring v6.2.9
+2025-08-13T13:36:40.068+09:00  INFO 22964 --- [spring_1demo] [restartedMain] o.i.spring_1demo.Spring1demoApplication  : No active profile set, falling back to 1 default profile: "default"
+2025-08-13T13:36:40.138+09:00  INFO 22964 --- [spring_1demo] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-08-13T13:36:40.834+09:00  INFO 22964 --- [spring_1demo] [restartedMain] o.i.s.spring.NewDemoController           : NewDemoController 持失切 - 
+2025-08-13T13:36:40.840+09:00  INFO 22964 --- [spring_1demo] [restartedMain] o.i.spring_1demo.spring.NewDemoService   : NewDemoService 持失切 - 
+2025-08-13T13:36:40.842+09:00  INFO 22964 --- [spring_1demo] [restartedMain] o.iclass.spring_1demo.spring.NewDemoDao  : NewDemoDao 持失切 - Hi,SpringBoot!!
+2025-08-13T13:36:40.943+09:00  INFO 22964 --- [spring_1demo] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-08-13T13:36:40.977+09:00  INFO 22964 --- [spring_1demo] [restartedMain] o.i.spring_1demo.Spring1demoApplication  : Started Spring1demoApplication in 1.56 seconds (process running for 2.149)
+2025-08-13T13:36:57.171+09:00  INFO 13896 --- [spring_1demo] [restartedMain] o.iclass.spring_1demo.DemoApplication    : Starting DemoApplication using Java 17.0.5 with PID 13896 (C:\Class250615\spring_workspace\spring_1demo\target\classes started by C103 in C:\Class250615\spring_workspace)
+2025-08-13T13:36:57.174+09:00 DEBUG 13896 --- [spring_1demo] [restartedMain] o.iclass.spring_1demo.DemoApplication    : Running with Spring Boot v3.5.4, Spring v6.2.9
+2025-08-13T13:36:57.176+09:00  INFO 13896 --- [spring_1demo] [restartedMain] o.iclass.spring_1demo.DemoApplication    : No active profile set, falling back to 1 default profile: "default"
+2025-08-13T13:36:57.245+09:00  INFO 13896 --- [spring_1demo] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-08-13T13:36:57.913+09:00  INFO 13896 --- [spring_1demo] [restartedMain] o.i.s.spring.NewDemoController           : NewDemoController 持失切 - 
+2025-08-13T13:36:57.919+09:00  INFO 13896 --- [spring_1demo] [restartedMain] o.i.spring_1demo.spring.NewDemoService   : NewDemoService 持失切 - 
+2025-08-13T13:36:57.921+09:00  INFO 13896 --- [spring_1demo] [restartedMain] o.iclass.spring_1demo.spring.NewDemoDao  : NewDemoDao 持失切 - Hi,SpringBoot!!
+2025-08-13T13:36:58.076+09:00  INFO 13896 --- [spring_1demo] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-08-13T13:36:58.102+09:00  INFO 13896 --- [spring_1demo] [restartedMain] o.iclass.spring_1demo.DemoApplication    : Started DemoApplication in 1.597 seconds (process running for 2.21)
+2025-08-13T13:36:58.118+09:00  INFO 13896 --- [spring_1demo] [restartedMain] o.iclass.spring_1demo.DemoApplication    : 授呪廃 切郊 莫縦税 DemoController 梓端 持失
+2025-08-13T13:36:58.123+09:00  INFO 13896 --- [spring_1demo] [restartedMain] org.iclass.spring_1demo.old.DemoDao      : DemoDao
+2025-08-13T13:36:58.125+09:00  INFO 13896 --- [spring_1demo] [restartedMain] o.iclass.spring_1demo.old.DemoService    : DemoService
+2025-08-13T13:36:58.126+09:00  INFO 13896 --- [spring_1demo] [restartedMain] o.i.spring_1demo.old.DemoController      : DemoController 持失切 - service : class org.iclass.spring_1demo.old.DemoService
+2025-08-13T13:36:58.127+09:00  INFO 13896 --- [spring_1demo] [restartedMain] o.iclass.spring_1demo.DemoApplication    : DemoApplication main - controller : class org.iclass.spring_1demo.old.DemoController
