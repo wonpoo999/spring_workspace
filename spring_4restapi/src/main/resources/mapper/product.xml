@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+  PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+  "https://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.iclass.spring_4restapi.mapper.ProductMapper">
+
+  <resultMap id="ProductMap" type="org.iclass.spring_4restapi.dto.ProductDto">
+    <id     property="pcode"    column="PCODE"/>
+    <result property="category" column="CATEGORY"/>
+    <result property="pname"    column="PNAME"/>
+    <result property="price"    column="PRICE"/>
+    <result property="regDate"  column="REG_DATE"/>
+  </resultMap>
+
+  <select id="selectByPk" parameterType="string" resultMap="ProductMap">
+    SELECT PCODE, CATEGORY, PNAME, PRICE, REG_DATE
+    FROM TBL_PRODUCT
+    WHERE PCODE = #{pcode}
+  </select>
+
+  <select id="selectByKeyword" parameterType="string" resultMap="ProductMap">
+    SELECT PCODE, CATEGORY, PNAME, PRICE, REG_DATE
+    FROM TBL_PRODUCT
+    WHERE PNAME LIKE '%' || #{keyword} || '%'
+    ORDER BY PCODE
+  </select>
+
+  <insert id="insert" parameterType="org.iclass.spring_4restapi.dto.ProductDto">
+    INSERT INTO TBL_PRODUCT (PCODE, CATEGORY, PNAME, PRICE)
+    VALUES (#{pcode}, #{category, jdbcType=VARCHAR}, #{pname}, #{price})
+  </insert>
+
+  <update id="update" parameterType="org.iclass.spring_4restapi.dto.ProductDto">
+    UPDATE TBL_PRODUCT
+    SET PNAME = #{pname},
+        PRICE = #{price},
+        CATEGORY = #{category, jdbcType=VARCHAR}
+    WHERE PCODE = #{pcode}
+  </update>
+
+  <delete id="delete" parameterType="string">
+    DELETE FROM TBL_PRODUCT WHERE PCODE = #{pcode}
+  </delete>
+</mapper>
