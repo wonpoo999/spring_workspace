@@ -1,8 +1,9 @@
 package org.iclass.spring_5webmvc.controller;
 
-import org.iclass.spring_5webmvc.TestDto;
+import org.iclass.spring_5webmvc.dto.TestDto;
 import org.springframework.stereotype.Controller;
 import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestParam;
 
 import lombok.extern.slf4j.Slf4j;
@@ -33,4 +34,12 @@ public class TestController_2Parameter {
     return "list";
   }
 
+  @PostMapping("/list")
+  public String save(TestDto dto) {
+    log.info("파라미터 저장 dto : {}", dto);
+    // 저장, 수정, 삭제 이후에는 다른 URL로 redirect
+    // return "redirect:/list"; 
+  // list get 요청 파라미터 없이 실행
+    return "redirect:/list?name=" + dto.getName() + "&age=" + dto.getAge();
+  }
 }
