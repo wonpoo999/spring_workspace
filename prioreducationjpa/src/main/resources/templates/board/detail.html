@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ko" xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <title th:text="${board.title}">상세</title>
+  <style>
+    body{font-family:system-ui,Malgun Gothic,sans-serif;margin:24px;max-width:920px}
+    .meta{color:#666;margin:8px 0 16px}
+    .btn{padding:6px 12px;border:1px solid #ccc;border-radius:8px;margin-right:6px}
+    .comment{border-top:1px solid #eee;padding:8px 0}
+    pre{white-space:pre-wrap;line-height:1.6}
+    form.inline{display:inline}
+  </style>
+</head>
+<body>
+  <h2 th:text="${board.title}">제목</h2>
+  <div class="meta">
+    <span th:text="'작성자 ' + ${board.writer}"></span> ·
+    <span th:text="'조회 ' + ${board.viewCount}"></span> ·
+    <span th:text="${board.createdAt}"></span>
+  </div>
+
+  <pre th:text="${board.content}">내용</pre>
+
+  <div style="margin-top:12px">
+    <a class="btn" th:href="@{|/boards/${board.id}/edit|}">수정</a>
+    <form class="inline" th:action="@{|/boards/${board.id}|}" method="post"
+          onsubmit="return confirm('삭제하시겠습니까?')">
+      <input type="hidden" name="_method" value="DELETE">
+      <button class="btn" type="submit">삭제</button>
+    </form>
+    <a class="btn" th:href="@{/boards}">목록</a>
+  </div>
+
+  <h3 style="margin-top:24px">댓글</h3>
+  <div th:if="${#lists.isEmpty(comments)}">댓글이 없습니다.</div>
+  <div th:each="c : ${comments}" class="comment">
+    <div><b th:text="${c.writer}">writer</b> · <span th:text="${c.createdAt}">time</span></div>
+    <div th:text="${c.content}">content</div>
+  </div>
+
+  <h4 style="margin-top:16px">댓글 쓰기</h4>
+  <form th:action="@{|/boards/${board.id}/comments|}" method="post">
+    <input type="text" name="writer" placeholder="작성자" required maxlength="50">
+    <br>
+    <textarea name="content" rows="3" placeholder="내용" required maxlength="1000" style="width:100%"></textarea>
+    <br>
+    <button class="btn" type="submit">등록</button>
+  </form>
+</body>
+</html>

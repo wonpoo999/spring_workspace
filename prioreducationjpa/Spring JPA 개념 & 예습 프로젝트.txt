@@ -1,0 +1,61 @@
+📘 Spring JPA 개념 & 예습 프로젝트 아이디어
+===================================
+
+1. JPA란?
+---------
+- Java Persistence API
+- 자바에서 ORM(Object Relational Mapping)을 위한 표준 인터페이스
+- 객체와 데이터베이스 테이블을 매핑해서 SQL 직접 작성 없이 데이터 처리 가능
+- JPA 자체는 명세(스펙), 실제 동작은 Hibernate 같은 구현체가 담당
+- Spring에서는 Spring Data JPA 제공 → 더 쉽게 사용 가능
+
+2. JPA의 장단점
+---------------
+[장점]
+- SQL 작성이 줄어 생산성 향상
+- 객체지향적으로 데이터 접근 가능 (Entity 중심)
+- 메서드 이름만으로 쿼리 자동 생성 가능
+- 캐시, Lazy Loading 지원
+- @Transactional 과 결합해 트랜잭션 관리 간편
+
+[단점]
+- 복잡한 쿼리에서는 성능 저하 가능
+- 원리를 이해하지 못하면 예기치 못한 문제 발생
+
+3. Spring Data JPA 기본 구성
+-----------------------------
+Entity : DB 테이블과 매핑되는 클래스
+Repository : CRUD 인터페이스, 자동 구현
+Service : 비즈니스 로직, 트랜잭션 관리
+Controller : 요청/응답 처리
+
+[Entity 예시]
+@Entity
+public class Member {
+    @Id @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private Long id;
+    private String name;
+    private int age;
+}
+
+[Repository 예시]
+public interface MemberRepository extends JpaRepository<Member, Long> {
+    List<Member> findByName(String name);
+}
+
+
+4. 정리
+-------
+- JPA는 객체 세계와 데이터베이스 세계를 이어주는 다리
+- Spring Data JPA로 DAO 작성 없이 CRUD 구현 가능
+- "간단한 CRUD → 연관관계 → 고급 기능" 순서로 학습 확장
+
+➕ 보충: MyBatis 기반 프로젝트와의 차이
+-----------------------------------
+- 예전 myboard 프로젝트는 **MyBatis + Oracle** 중심으로, SQL을 직접 작성하고 매퍼(XML)로 DTO를 다루는 구조였다.
+- prioreducationjpa 프로젝트는 **Spring Data JPA** 중심으로, SQL은 자동 생성되고 **@Entity** 객체 자체가 중심이 된다.
+- MyBatis는 복잡한 쿼리·튜닝에 강하고, JPA는 빠른 개발과 연관관계 매핑에 유리하다.
+- myboard에서는 하트/북마크/신고, 이미지 업로드, SSE 같은 **부가 기능**까지 구현했지만,
+  prioreducationjpa는 **CRUD + 페이징/검색 + 댓글** 같은 코어 기능 위주다.
+- 따라서 JPA 학습용 프로젝트에서는 "엔티티 생명주기, 지연로딩, 변경감지"를 익히는 게 핵심이고,
+  예전 MyBatis 기반 실습은 "실무에서의 SQL 최적화, 부가 기능 통합"을 체험하는 용도였다.

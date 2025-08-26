@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ko" xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <title th:text="${mode == 'new'} ? '글쓰기' : '글수정'">글쓰기</title>
+  <style>
+    body { font-family: system-ui, Malgun Gothic, sans-serif; margin: 24px; max-width: 920px }
+    label { display: block; margin: 10px 0 4px }
+    input, textarea { width: 100%; padding: 8px; border: 1px solid #ccc; border-radius: 8px }
+    .row { margin-bottom: 10px }
+    .btn { padding: 8px 14px; border: 1px solid #ccc; border-radius: 8px; text-decoration: none; background: #fff; cursor: pointer }
+    .btn + .btn { margin-left: 6px }
+  </style>
+</head>
+<body>
+  <h2 th:text="${mode == 'new'} ? '글쓰기' : '글수정'">글쓰기</h2>
+
+  <!-- 컨트롤러에서 내려준 action 문자열만 사용: 파싱 오류 방지 -->
+  <form th:action="${action}" method="post">
+    <!-- 수정 화면일 때만 HTTP Method Override (HiddenHttpMethodFilter) -->
+    <input type="hidden" name="_method" th:if="${mode == 'edit'}" value="put">
+
+    <!-- (선택) Spring Security CSRF -->
+    <input type="hidden" th:if="${_csrf != null}" th:name="${_csrf.parameterName}" th:value="${_csrf.token}">
+
+    <div class="row">
+      <label for="title">제목</label>
+      <input id="title" type="text" name="title"
+             th:value="${board == null} ? '' : board.title"
+             required maxlength="200" autocomplete="off">
+    </div>
+
+    <!-- 작성자는 신규에서만 입력, 수정에서는 보여주기만(선택) -->
+    <div class="row" th:if="${mode == 'new'}">
+      <label for="writer">작성자</label>
+      <input id="writer" type="text" name="writer"
+             required maxlength="50" autocomplete="off">
+    </div>
+    <div class="row" th:if="${mode == 'edit'}">
+      <label>작성자</label>
+      <div th:text="${board == null} ? '' : board.writer">writer</div>
+    </div>
+
+    <div class="row">
+      <label for="content">내용</label>
+      <textarea id="content" name="content" rows="10" required
+                th:text="${board == null} ? '' : board.content"></textarea>
+    </div>
+
+    <button class="btn" type="submit" th:text="${mode == 'new'} ? '등록' : '수정'">등록</button>
+    <a class="btn" th:href="@{/boards}">목록</a>
+  </form>
+</body>
+</html>

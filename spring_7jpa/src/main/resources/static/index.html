@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <title>spring_7jpa API 테스트</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 860px; margin: 32px auto; padding: 0 16px; }
+    h1 { margin-bottom: 8px; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .row { margin: 12px 0; }
+    input, button { font-size: 16px; padding: 8px 10px; }
+    button { cursor: pointer; }
+    .btns { display:flex; gap:8px; flex-wrap:wrap; margin: 12px 0; }
+    pre { background:#111; color:#eaeaea; padding:12px; border-radius:8px; overflow:auto; min-height:120px; }
+    small{color:#666}
+    code{background:#f3f3f3;padding:2px 4px;border-radius:4px}
+  </style>
+</head>
+<body>
+  <h1>spring_7jpa API 테스트</h1>
+  <small>서버: <code>http://localhost:8080</code> / 베이스 경로: <code>/api/todos</code></small>
+
+  <section class="row">
+    <h2>입력</h2>
+    <div class="grid">
+      <label>title<br/><input id="title" placeholder="예: 운동" /></label>
+      <label>username<br/><input id="username" placeholder="예: iclass" /></label>
+      <label>todoDate (yyyy-MM-dd)<br/><input id="todoDate" placeholder="예: 2025-09-01" /></label>
+      <label>id (수정/토글/삭제에 사용)<br/><input id="todoId" placeholder="예: 1" /></label>
+    </div>
+    <div class="btns">
+      <button id="btnCreate">POST /api/todos (저장)</button>
+      <button id="btnGetByUser">GET /api/todos/{username} (조회)</button>
+      <button id="btnUpdate">PUT /api/todos/{id} (수정)</button>
+      <button id="btnToggle">PATCH /api/todos/{id}/toggle (체크 토글)</button>
+      <button id="btnDelete">DELETE /api/todos/{id} (삭제)</button>
+    </div>
+  </section>
+
+  <section class="row">
+    <h2>응답</h2>
+    <pre id="out">여기에 결과가 표시됩니다.</pre>
+  </section>
+
+  <script>
+    const $ = (id) => document.getElementById(id);
+    const out = $("out");
+
+    const show = async (res) => {
+      let text;
+      try {
+        const ct = res.headers.get("content-type") || "";
+        if (ct.includes("application/json")) {
+          const json = await res.json();
+          text = JSON.stringify(json, null, 2);
+        } else {
+          text = await res.text();
+        }
+      } catch (e) {
+        text = "응답 파싱 에러: " + e;
+      }
+      out.textContent = `[${res.status} ${res.statusText}]\n` + text;
+    };
+
+    $("btnCreate").onclick = async () => {
+      const body = {
+        title: $("title").value || "운동",
+        username: $("username").value || "iclass",
+        todoDate: $("todoDate").value || "2025-09-01",
+      };
+      const res = await fetch("/api/todos", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(body),
+      });
+      await show(res);
+    };
+
+    $("btnGetByUser").onclick = async () => {
+      const u = $("username").value || "iclass";
+      const res = await fetch(`/api/todos/${encodeURIComponent(u)}`);
+      await show(res);
+    };
+
+    $("btnUpdate").onclick = async () => {
+      const id = $("todoId").value;
+      if (!id) return (out.textContent = "id를 입력하세요.");
+      const body = {
+        title: $("title").value || "수정된 제목",
+        todoDate: $("todoDate").value || "2025-09-02",
+        checked: false,
+      };
+      const res = await fetch(`/api/todos/${encodeURIComponent(id)}`, {
+        method: "PUT",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(body),
+      });
+      await show(res);
+    };
+
+    $("btnToggle").onclick = async () => {
+      const id = $("todoId").value;
+      if (!id) return (out.textContent = "id를 입력하세요.");
+      const res = await fetch(`/api/todos/${encodeURIComponent(id)}/toggle`, {
+        method: "PATCH",
+      });
+      await show(res);
+    };
+
+    $("btnDelete").onclick = async () => {
+      const id = $("todoId").value;
+      if (!id) return (out.textContent = "id를 입력하세요.");
+      const res = await fetch(`/api/todos/${encodeURIComponent(id)}`, {
+        method: "DELETE",
+      });
+      await show(res);
+    };
+  </script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ko" xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <title>게시판 목록</title>
+  <style>
+    body{font-family:system-ui,Segoe UI,Apple SD Gothic Neo,Malgun Gothic,sans-serif;margin:24px}
+    table{width:100%;border-collapse:collapse}
+    th,td{border-bottom:1px solid #ddd;padding:8px;text-align:left}
+    .topbar{display:flex;gap:8px;align-items:center;justify-content:space-between;margin-bottom:12px}
+    .pager a, .pager span{margin:0 4px;text-decoration:none}
+    .btn{padding:6px 12px;border:1px solid #ccc;border-radius:8px}
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <form th:action="@{/boards}" method="get">
+      <select name="by">
+        <option value="title" th:selected="${by=='title'}">제목</option>
+        <option value="writer" th:selected="${by=='writer'}">작성자</option>
+      </select>
+      <input type="text" name="q" th:value="${q}" placeholder="검색어">
+      <button class="btn" type="submit">검색</button>
+    </form>
+    <a class="btn" th:href="@{/boards/new}">글쓰기</a>
+  </div>
+
+  <table>
+    <thead>
+      <tr><th>ID</th><th>제목</th><th>작성자</th><th>조회</th><th>작성일</th></tr>
+    </thead>
+    <tbody>
+      <tr th:each="b : ${page.content}">
+        <td th:text="${b.id}">1</td>
+        <td><a th:href="@{|/boards/${b.id}|}" th:text="${b.title}">제목</a></td>
+        <td th:text="${b.writer}">writer</td>
+        <td th:text="${b.viewCount}">0</td>
+        <td th:text="${b.createdAt}">2025-01-01 00:00</td>
+      </tr>
+      <tr th:if="${page.content.isEmpty()}"><td colspan="5">글이 없습니다.</td></tr>
+    </tbody>
+  </table>
+
+  <div class="pager" style="margin-top:12px">
+    <a th:if="${!page.first}" th:href="@{/boards(page=${page.number-1},size=${page.size},q=${q},by=${by})}">이전</a>
+    <span th:each="i : ${#numbers.sequence(0, page.totalPages-1)}">
+      <a th:if="${i!=page.number}" th:href="@{/boards(page=${i},size=${page.size},q=${q},by=${by})}" th:text="${i+1}">1</a>
+      <span th:if="${i==page.number}" th:text="${i+1}" style="font-weight:bold">1</span>
+    </span>
+    <a th:if="${!page.last}" th:href="@{/boards(page=${page.number+1},size=${page.size},q=${q},by=${by})}">다음</a>
+  </div>
+</body>
+</html>
